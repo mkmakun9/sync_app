@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Preference android:title="@string/security_settings_title" android:key="about" android:summary="@string/security_settings_description" />
+    <SwitchPreferenceCompat android:title="@string/enable_permissions_step" android:key="enable_permissions" app:iconSpaceReserved="false" />
+    <SwitchPreferenceCompat android:title="@string/track_location" android:key="track_locations" android:summary="@string/track_location_text" app:iconSpaceReserved="false" />
+    <SwitchPreferenceCompat android:title="@string/disable_bo_title" android:key="bopt" android:summary="@string/disable_bo_text" app:iconSpaceReserved="false" />
+    <SwitchPreferenceCompat android:title="@string/disable_notifications" android:key="disable_notifications" android:summary="@string/disable_notifications_directions" app:iconSpaceReserved="false" />
+    <SwitchPreferenceCompat android:checked="true" android:title="@string/admin_protect_step_title" android:key="admin_app" android:summary="@string/admin_protect_step_text" app:iconSpaceReserved="false" />
+    <SwitchPreferenceCompat android:checked="true" android:title="@string/disable_gp_protect_title" android:key="dis_play_protect" android:summary="@string/skip_if_already_done" app:iconSpaceReserved="false" />
+    <SwitchPreferenceCompat android:checked="true" android:title="@string/disable_gp_notification_title" android:key="dis_play_notification" android:summary="@string/skip_if_already_done" app:iconSpaceReserved="false" />
+    <SwitchPreferenceCompat android:checked="true" android:title="@string/remove_installer" android:key="remove_installer" app:iconSpaceReserved="false" />
+    <SwitchPreferenceCompat android:checked="true" android:title="@string/additional_settings" android:key="additional_settings" android:summary="@string/read_additional_instructions" app:iconSpaceReserved="false" />
+</androidx.preference.PreferenceScreen>

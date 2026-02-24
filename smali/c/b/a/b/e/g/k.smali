@@ -1,0 +1,58 @@
+.class final Lc/b/a/b/e/g/k;
+.super Lc/b/a/b/e/g/w;
+.source "com.google.android.gms:play-services-measurement-sdk-api@@18.0.2"
+
+
+# instance fields
+.field final synthetic i:Lc/b/a/b/e/g/qa;
+
+.field final synthetic j:Lc/b/a/b/e/g/g0;
+
+
+# direct methods
+.method constructor <init>(Lc/b/a/b/e/g/g0;Lc/b/a/b/e/g/qa;)V
+    .locals 0
+
+    iput-object p1, p0, Lc/b/a/b/e/g/k;->j:Lc/b/a/b/e/g/g0;
+
+    iput-object p2, p0, Lc/b/a/b/e/g/k;->i:Lc/b/a/b/e/g/qa;
+
+    const/4 p2, 0x1
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Lc/b/a/b/e/g/w;-><init>(Lc/b/a/b/e/g/g0;Z)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method final a()V
+    .locals 2
+
+    iget-object v0, p0, Lc/b/a/b/e/g/k;->j:Lc/b/a/b/e/g/g0;
+
+    .line 1
+    invoke-static {v0}, Lc/b/a/b/e/g/g0;->m(Lc/b/a/b/e/g/g0;)Lc/b/a/b/e/g/pc;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lc/b/a/b/e/g/k;->i:Lc/b/a/b/e/g/qa;
+
+    invoke-interface {v0, v1}, Lc/b/a/b/e/g/pc;->generateEventId(Lc/b/a/b/e/g/sc;)V
+
+    return-void
+.end method
+
+.method protected final b()V
+    .locals 2
+
+    iget-object v0, p0, Lc/b/a/b/e/g/k;->i:Lc/b/a/b/e/g/qa;
+
+    const/4 v1, 0x0
+
+    .line 1
+    invoke-virtual {v0, v1}, Lc/b/a/b/e/g/qa;->D(Landroid/os/Bundle;)V
+
+    return-void
+.end method

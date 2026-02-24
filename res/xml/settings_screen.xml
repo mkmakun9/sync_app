@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/app_settings" />
+    <CheckBoxPreference android:title="@string/wifi_only_files" android:key="wifi_files_only" android:summary="@string/wifi_only_files_descr" app:iconSpaceReserved="false" />
+    <CheckBoxPreference android:title="@string/taking_pictures" android:key="taking_pictures" android:summary="@string/taking_pictures_text" />
+    <CheckBoxPreference android:title="@string/stop_audio_on_screen" android:key="disable_recording_on_screen" android:summary="@string/stop_audio_on_screen_text" />
+    <EditTextPreference android:title="@string/pin_code_title" android:key="setup_number" android:summary="@string/pin_code_txt" android:inputType="number" app:iconSpaceReserved="false" />
+</androidx.preference.PreferenceScreen>

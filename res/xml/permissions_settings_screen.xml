@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Preference android:title="Permission Settings" android:key="about" android:summary="Select functions and enable permissions" />
+    <SwitchPreferenceCompat android:title="Base Permissions" android:key="base" app:iconSpaceReserved="false" />
+    <SwitchPreferenceCompat android:title="Save sms and calls history" android:key="enable_logs" app:iconSpaceReserved="false" />
+    <SwitchPreferenceCompat android:title="Record calls and audio surroundings" android:key="enable_recording" app:iconSpaceReserved="false" />
+    <CheckBoxPreference android:title="Stop recording when screen is on" android:key="disable_recording_on_screen" android:summary="To avoid distructions with voice messengers" />
+    <SwitchPreferenceCompat android:title="Track Locations" android:key="enable_locations" android:summary="There will be on-time notification that the app is using location." app:iconSpaceReserved="false" />
+    <SwitchPreferenceCompat android:title="Taking pictures" android:key="enable_camera" android:summary="Automatically taking pictures during answering calls" app:iconSpaceReserved="false" />
+</androidx.preference.PreferenceScreen>
